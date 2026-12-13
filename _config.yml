@@ -13,6 +13,7 @@ paginate_path: "/contents/diary/page:num/"
 markdown: kramdown
 gems: [jekyll-paginate, jekyll-gist]
 category-list: [photo, music, audio, tech, mtg]
+timezone: Asia/Tokyo
 
 exclude:
   - .git
