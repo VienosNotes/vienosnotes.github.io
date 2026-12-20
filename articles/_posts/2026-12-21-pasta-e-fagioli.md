@@ -5,7 +5,7 @@ category:
 tags:
 ---
 
-最近ハマっているパスタ・エ・ファジョーリ（直訳：パスタと豆）の作り方の紹介です。
+最近ハマっているパスタ・エ・ファジョーリ（直訳：パスタとインゲン豆）の作り方の紹介です。
 
 <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">パスタ・エ・ファジョーリ完成。致死量の玉ねぎとセロリが入っててうまい https://t.co/4DdCB1U6ny</p>&mdash; D.Aoki (Amamori） (@VienosNotes) <a href="https://x.com/VienosNotes/status/2132078016205357359?ref_src=twsrc%5Etfw">December 13, 2026</a></blockquote>
 <script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
